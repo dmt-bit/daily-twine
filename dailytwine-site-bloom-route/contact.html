@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily Twine | Contact</title>
+<meta name="description" content="Contact Daily Twine, product manager for AI and consumer products.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+
+
+  :root{
+    --bg: #16140f;
+    --bg-raise: #1d1a14;
+    --paper: #f3ecdc;
+    --ink: #ece4cf;
+    --ink-dim: #b6ac97;
+    --line: #8c8468;
+    --line-dim: #4a4536;
+    --accent: #e0508a;
+  }
+  *{ box-sizing: border-box; }
+  html{ scroll-behavior: smooth; }
+  html,body{ margin:0; padding:0; }
+  body{
+    background: var(--bg); color: var(--ink);
+    font-family: 'Inter', sans-serif; line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap{ max-width: 1080px; margin: 0 auto; padding: 0 28px; }
+  a{ color: inherit; }
+
+  nav{
+    border-bottom: 1px solid var(--line-dim);
+    position: sticky; top: 0; background: rgba(22,20,15,0.92); backdrop-filter: blur(6px);
+    z-index: 10;
+  }
+  nav .wrap{ display:flex; align-items:center; justify-content:space-between; padding: 20px 28px; }
+  .wordmark{
+    font-family:'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 19px; color: var(--paper);
+    text-decoration:none; letter-spacing: -0.01em;
+  }
+  .nav-links{ display:flex; gap: 34px; list-style:none; margin:0; padding:0; }
+  .nav-links a{
+    text-decoration:none; color: var(--paper); font-size: 14.5px; font-weight: 500;
+    padding-bottom: 4px; border-bottom: 1px solid transparent;
+    filter: blur(2.5px); opacity: 0.45;
+    transition: filter 0.4s ease, opacity 0.4s ease, border-color 0.4s ease;
+  }
+  .nav-links a:hover, .nav-links a:focus-visible,
+  .nav-links a[aria-current="page"]{
+    filter: blur(0); opacity: 1; border-color: var(--accent);
+  }
+  @media (max-width: 640px){
+    .nav-links{ display:none; }
+  }
+
+  .btn{
+    display:inline-flex; align-items:center; gap:8px; text-decoration:none;
+    padding: 13px 22px; border-radius: 3px; font-size: 14.5px; font-weight: 600;
+    transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+  }
+  .btn-solid{ background: var(--accent); color: var(--paper); }
+  .btn-solid:hover{ transform: translateY(-1px); }
+  .btn-ghost{ border: 1px solid var(--line-dim); color: var(--ink); }
+  .btn-ghost:hover{ border-color: var(--accent); color: var(--paper); }
+
+  footer{
+    padding: 30px 0 50px; border-top: 1px solid var(--line-dim);
+    font-size: 12.5px; color: var(--ink-dim);
+  }
+  footer .wrap{ display:flex; justify-content:space-between; width:100%; }
+  footer a{
+    text-decoration:none; color: var(--ink-dim);
+    filter: blur(2px); opacity: 0.55;
+    transition: filter 0.4s ease, opacity 0.4s ease;
+  }
+  footer a:hover, footer a:focus-visible{ filter: blur(0); opacity: 1; color: var(--paper); }
+
+  /* Contact */
+  .contact-page{ padding: 56px 0 80px; max-width: 640px; }
+  .kicker{
+    font-size: 12.5px; letter-spacing: 0.04em; text-transform: uppercase;
+    color: var(--accent); font-weight: 600; margin: 0 0 12px;
+  }
+  h1{
+    font-family:'Bricolage Grotesque', sans-serif; font-weight: 700;
+    font-size: clamp(42px, 6.4vw, 72px); line-height: 0.98; letter-spacing: -0.02em;
+    margin: 0 0 14px; color: var(--paper);
+  }
+  .lede{ font-size: 18px; color: var(--ink-dim); margin: 0 0 28px; max-width: 46ch; }
+  .contact-ctas{ display:flex; gap: 12px; flex-wrap: wrap; margin: 0 0 40px; }
+  h2{
+    font-family:'Bricolage Grotesque', sans-serif; font-weight: 700;
+    font-size: 22px; letter-spacing: -0.01em; color: var(--paper);
+    margin: 0 0 16px;
+  }
+  .form-card{
+    background: var(--bg-raise); border: 1px solid var(--line-dim); border-radius: 5px;
+    padding: 26px 24px;
+  }
+  .field{ margin: 0 0 18px; }
+  .field label{ display:block; font-size: 13.5px; font-weight: 600; color: var(--paper); margin: 0 0 6px; }
+  .field input, .field textarea{
+    width: 100%; font: inherit; font-size: 15px; color: var(--ink);
+    background: var(--bg); border: 1px solid var(--line-dim); border-radius: 3px;
+    padding: 12px 14px; transition: border-color 0.15s ease;
+  }
+  .field textarea{ min-height: 160px; resize: vertical; }
+  .field input:focus, .field textarea:focus{ outline: none; border-color: var(--accent); }
+  .form-card button.btn{ border: 0; cursor: pointer; font-family: inherit; }
+  .form-note{ font-size: 13.5px; color: var(--ink-dim); margin: 16px 0 0; }
+  .form-note a{ color: var(--paper); text-decoration:none; border-bottom: 1px solid var(--line-dim); }
+  .form-note a:hover{ border-color: var(--accent); }
+  .form-status{ font-size: 13.5px; color: var(--accent); margin: 12px 0 0; min-height: 1em; }
+
+
+  /* Mobile nav */
+  .nav-toggle{ display:none; }
+  @media (max-width: 640px){
+    nav .wrap{ position: relative; }
+    .nav-toggle{
+      display:inline-flex; align-items:center; justify-content:center; gap: 8px;
+      background: transparent; color: var(--paper); font: inherit; font-size: 14.5px; font-weight: 500;
+      border: 1px solid var(--line-dim); border-radius: 3px; padding: 10px 14px; min-height: 44px;
+      cursor: pointer;
+    }
+    .nav-toggle:hover, .nav-toggle:focus-visible{ border-color: var(--accent); outline: none; }
+    .nav-toggle-bars, .nav-toggle-bars::before, .nav-toggle-bars::after{
+      display:block; width: 18px; height: 2px; background: var(--paper); border-radius: 1px;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .nav-toggle-bars{ position: relative; }
+    .nav-toggle-bars::before, .nav-toggle-bars::after{ content:""; position:absolute; left:0; }
+    .nav-toggle-bars::before{ top: -6px; }
+    .nav-toggle-bars::after{ top: 6px; }
+    .nav-toggle[aria-expanded="true"] .nav-toggle-bars{ background: transparent; }
+    .nav-toggle[aria-expanded="true"] .nav-toggle-bars::before{ transform: translateY(6px) rotate(45deg); }
+    .nav-toggle[aria-expanded="true"] .nav-toggle-bars::after{ transform: translateY(-6px) rotate(-45deg); }
+    nav.nav-open .nav-links{
+      display:flex; flex-direction: column; gap: 0;
+      position: absolute; left: 0; right: 0; top: 100%;
+      background: var(--bg); border-bottom: 1px solid var(--line-dim);
+      padding: 6px 28px 14px;
+    }
+    nav.nav-open .nav-links li{ border-top: 1px solid var(--line-dim); }
+    nav.nav-open .nav-links li:first-child{ border-top: 0; }
+    nav.nav-open .nav-links a{
+      display:block; padding: 14px 0; font-size: 16px;
+      filter: none; opacity: 1; border-bottom: 0;
+    }
+    nav.nav-open .nav-links a[aria-current="page"]{ color: var(--accent); }
+  }
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="wordmark" href="index.html">Daily Twine</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-text">Menu</span></button>
+    <ul class="nav-links" id="site-nav">
+      <li><a href="skillprint.html">Skillprint</a></li>
+      <li><a href="case-studies.html">Case Studies</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="wrap">
+  <section class="contact-page">
+    <p class="kicker">Contact</p>
+    <h1>Let&#x27;s talk.</h1>
+    <p class="lede">Hiring for a product role, or want to compare notes on AI products? Connect on LinkedIn or send me a note below.</p>
+    <div class="contact-ctas">
+      <a class="btn btn-solid" href="https://www.linkedin.com/in/dailytwine" target="_blank" rel="noopener">Connect on LinkedIn</a>
+      <a class="btn btn-ghost" href="resume.html">View resume</a>
+    </div>
+
+    <div class="form-card">
+      <h2>Send me an email</h2>
+      <form id="contact-form" action="mailto:twinedaily@gmail.com" method="post" enctype="text/plain">
+        <div class="field">
+          <label for="cf-name">Name</label>
+          <input id="cf-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="cf-email">Email</label>
+          <input id="cf-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" required></textarea>
+        </div>
+        <button class="btn btn-solid" type="submit">Open in my email app</button>
+        <p class="form-status" id="cf-status" role="status" aria-live="polite"></p>
+      </form>
+      <p class="form-note">This opens your email app with the message filled in. If nothing opens, email me directly at <a href="mailto:twinedaily@gmail.com">twinedaily@gmail.com</a>.</p>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>Daily Twine</span>
+    <span><a href="mailto:twinedaily@gmail.com">twinedaily@gmail.com</a></span>
+  </div>
+</footer>
+<script>
+(function () {
+  var form = document.getElementById('contact-form');
+  var status = document.getElementById('cf-status');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!form.reportValidity()) return;
+    var name = form.elements.name.value.trim();
+    var email = form.elements.email.value.trim();
+    var message = form.elements.message.value.trim();
+    var subject = 'Portfolio inquiry from ' + name;
+    var body = message + '\n\n' + name + '\n' + email;
+    window.location.href = 'mailto:twinedaily@gmail.com?subject=' +
+      encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    status.textContent = 'Opening your email app. If nothing happens, email twinedaily@gmail.com directly.';
+  });
+})();
+</script>
+<script>
+(function () {
+  var nav = document.querySelector('nav');
+  var btn = nav && nav.querySelector('.nav-toggle');
+  if (!btn) return;
+  function setOpen(open) {
+    nav.classList.toggle('nav-open', open);
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  }
+  btn.addEventListener('click', function () { setOpen(btn.getAttribute('aria-expanded') !== 'true'); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && btn.getAttribute('aria-expanded') === 'true') { setOpen(false); btn.focus(); }
+  });
+  nav.querySelectorAll('.nav-links a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
+  window.addEventListener('resize', function () { if (window.innerWidth > 640) setOpen(false); });
+})();
+</script>
+</body>
+</html>
